@@ -726,9 +726,14 @@ KSS.getSandbox = function(name) {
 };
 
 KSS.init = function() {
+    if (typeof(DProxy) == 'undefined') {
+        setTimeout(KSS.init, 100);
+        return false;
+    }
     Object.values(KSS.sandboxes).forEach( c => c.sb.init() );
     const kssReadyEvent = new CustomEvent('kssready', { detail: { ksssandboxes: KSS.sandboxes } });
     window.dispatchEvent(kssReadyEvent);
+    return true;
 };
 
 KSS.ready = KSS.init;
