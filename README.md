@@ -10,11 +10,12 @@ As the saying goes: *“Don't use a sledgehammer to kill a fly.”*
 - [x] Make a way to create sandbox as small modules and integrate them in one APP.
 - [x] Check nested structures.
 - [x] Maybe add text nodes?
-- [-] Improve elements index and search strategy.
+- [ ] Improve elements index and search strategy.
 - [x] Resolve remove and insert into arrays and iterable objects.
 - [ ] Array pop does not work
 - [ ] **Make it usable by others than me :P**
-- 
+
+
 ## DOC
 It doesn't make sense yet; I'm constantly changing how the heck it works. 
 
